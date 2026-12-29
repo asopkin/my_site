@@ -9,7 +9,7 @@
 }
 
 body{
-    font-family: 'Arial';
+    font-family: 'Times New Roman', Times, serif;
     font-size: 20px;
     color: white;
 }
@@ -25,7 +25,7 @@ body{
 
 
     font-color: black;
-    font-family: 'mankSans';
+    font-family: 'Times New Roman', Times, serif;
     font-size: 30px;
 }
 .nav li{
@@ -56,14 +56,14 @@ body{
 .nav li a:hover {
 
   /* color when hover */
-  color:#C0392B;
+  color:#960018;
 }
 
 .nav li a:hover ~ span {
    animation:ul 0.3s ease-out;
 
    /* color bottom bar turns with hover */
-   background:#C0392B;
+   background:#960018;
 }
 
 @keyframes ul {
@@ -256,7 +256,7 @@ body{
 	color: white;
 	text-align: center;
 
-	font-family: 'mankSans';
+	font-family: 'Times New Roman', Times, serif;
 	font-size: 50px;
 }
 
@@ -273,7 +273,7 @@ body{
 .my-music{
   h2{
     padding-top: 60px;
-    font-family: 'mankSans';
+    font-family: 'Times New Roman', Times, serif;
     font-size: 30px;
     
     text-align: center;
@@ -290,7 +290,7 @@ body{
 #music-recent{
   padding-top: 50px;
   list-style: none;
- font-family: 'mankSans';
+ font-family: 'Times New Roman', Times, serif;
   font-size: 35px;
   
 
@@ -328,7 +328,7 @@ body{
 #music-feed{
   padding-top: 50px;
   list-style: none;
-  font-family: 'mankSans';
+  font-family: 'Times New Roman', Times, serif;
   font-size: 35px;
   
 
@@ -373,7 +373,7 @@ body{
   padding-bottom: 200px;
 
   /* fonts */
-  font-family: Arial;
+  font-family: 'Times New Roman', Times, serif;
   font-size: 50px;
   
   color: black;
@@ -421,23 +421,23 @@ body{
 }
 
 input:not([type]):focus:not([readonly]), input[type=text]:focus:not([readonly]), input[type=password]:focus:not([readonly]), input[type=email]:focus:not([readonly]), input[type=url]:focus:not([readonly]), input[type=time]:focus:not([readonly]), input[type=date]:focus:not([readonly]), input[type=datetime]:focus:not([readonly]), input[type=datetime-local]:focus:not([readonly]), input[type=tel]:focus:not([readonly]), input[type=number]:focus:not([readonly]), input[type=search]:focus:not([readonly]), textarea.materialize-textarea:focus:not([readonly]) {
-    border-bottom: 1px solid #C0392B !important;
-    box-shadow: 0 1px 0 0 #C0392B !important;
+    border-bottom: 1px solid #960018 !important;
+    box-shadow: 0 1px 0 0 #960018 !important;
 }
 
 input:not([type]):focus:not([readonly]), input[type=text]:focus:not([readonly])+label, input[type=password]:focus:not([readonly]), input[type=email]:focus:not([readonly])+label, input[type=url]:focus:not([readonly]), input[type=time]:focus:not([readonly]), input[type=date]:focus:not([readonly]), input[type=datetime]:focus:not([readonly]), input[type=datetime-local]:focus:not([readonly]), input[type=tel]:focus:not([readonly]), input[type=number]:focus:not([readonly]), input[type=search]:focus:not([readonly]), textarea.materialize-textarea:focus:not([readonly])+label {
-    color: #C0392B !important;
+    color: #960018 !important;
 }
 
 .input-field{
   padding-top: 5px;
 }
 .input-field .prefix.active{
-     color: #C0392B !important;
+     color: #960018 !important;
 }
 
 #submit-button{
-background-color: #C0392B;
+background-color: #960018;
 color: white;
 }
 
@@ -468,7 +468,7 @@ color: white;
 }
 
 body {
-  font-family: 'Arial', sans-serif;
+  font-family: 'Times New Roman', Times, serif;
   font-size: 16px;
   font-weight: 300;
   line-height: 22px;
@@ -592,7 +592,7 @@ h3 {
   width: 100%;
   height: 50%;
   padding: 10px;
-  font-family: 'mankSans';
+  font-family: 'Times New Roman', Times, serif;
   font-size: 1.8em;
   line-height: 1.4em;
   color: black;
@@ -614,7 +614,7 @@ h3 {
   width: 100%;
   height: 50%;
   padding: 10px;
-  font-family: 'mankSans';
+  font-family: 'Times New Roman', Times, serif;
   font-size: 1em;
   font-weight: 800;
   line-height: 1.4em;
@@ -637,3 +637,13 @@ h3 {
   bottom: 0;
 }
 
+
+/* contact links */
+#contact a {
+  color: #960018;
+}
+
+#contact a:hover {
+  color: #6B0011;
+  text-decoration: underline;
+}

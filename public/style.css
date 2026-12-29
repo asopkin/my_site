@@ -6,7 +6,8 @@
 }
 
 body{
-    font-family: 'Arial';
+    font-family: 'Times New Roman', Times, serif;
+    color: #222;
 }
 
 /* nav */
@@ -20,8 +21,9 @@ body{
 
 
     font-color: black;
-    font-family: 'mankSans';
-    font-size: 30px;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 26px;
+    letter-spacing: 0.04em;
 }
 .nav li{
   position: relative;
@@ -51,14 +53,14 @@ body{
 .nav li a:hover {
 
   /* color when hover */
-  color:#C0392B;
+  color:#960018;
 }
 
 .nav li a:hover ~ span {
    animation:ul 0.3s ease-out;
 
    /* color bottom bar turns with hover */
-   background:#C0392B;
+   background:#960018;
 }
 
 @keyframes ul {
@@ -82,8 +84,8 @@ body{
 
     #blurb{
       margin-top: 5%;
-      font-size: 24px;
-      line-height: normal;
+      font-size: 22px;
+      line-height: 1.6;
     }
 
 
@@ -407,4 +409,14 @@ body{
   .card-action{
     color: $apricot-color;
   }
+}
+
+/* contact links */
+#contact a {
+  color: #960018;
+}
+
+#contact a:hover {
+  color: #6B0011;
+  text-decoration: underline;
 }

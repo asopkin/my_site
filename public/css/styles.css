@@ -4197,7 +4197,7 @@ table.hover tr:nth-of-type(even):hover {
   /* IE9 Compat Modes */ }
 /* line 11, ../../source_sass/_base.scss */
 body {
-  font-family: 'Arial';
+  font-family: 'Times New Roman', Times, serif;
   font-size: 20px;
   color: white; }
 
@@ -4210,7 +4210,7 @@ body {
   padding: 0;
   margin-top: 25px;
   font-color: black;
-  font-family: 'mankSans';
+  font-family: 'Times New Roman', Times, serif;
   font-size: 30px; }
 
 /* line 31, ../../source_sass/_base.scss */
@@ -4243,13 +4243,13 @@ body {
 /* line 56, ../../source_sass/_base.scss */
 .nav li a:hover {
   /* color when hover */
-  color: #C0392B; }
+  color: #960018; }
 
 /* line 62, ../../source_sass/_base.scss */
 .nav li a:hover ~ span {
   animation: ul 0.3s ease-out;
   /* color bottom bar turns with hover */
-  background: #C0392B; }
+  background: #960018; }
 
 @keyframes ul {
   0% {
@@ -4419,7 +4419,7 @@ body {
   /* text */
   color: white;
   text-align: center;
-  font-family: 'mankSans';
+  font-family: 'Times New Roman', Times, serif;
   font-size: 50px; }
   /* line 251, ../../source_sass/_base.scss */
   .about-me h2 {
@@ -4438,7 +4438,7 @@ body {
 /* line 274, ../../source_sass/_base.scss */
 .my-music h2 {
   padding-top: 60px;
-  font-family: 'mankSans';
+  font-family: 'Times New Roman', Times, serif;
   font-size: 30px;
   text-align: center; }
 /* line 282, ../../source_sass/_base.scss */
@@ -4451,7 +4451,7 @@ body {
 #music-recent {
   padding-top: 50px;
   list-style: none;
-  font-family: 'mankSans';
+  font-family: 'Times New Roman', Times, serif;
   font-size: 35px;
   /* center */ }
   /* line 298, ../../source_sass/_base.scss */
@@ -4486,7 +4486,7 @@ body {
 #music-feed {
   padding-top: 50px;
   list-style: none;
-  font-family: 'mankSans';
+  font-family: 'Times New Roman', Times, serif;
   font-size: 35px;
   height: 100%;
   /* center */ }
@@ -4524,7 +4524,7 @@ body {
   margin-top: 80px;
   padding-bottom: 200px;
   /* fonts */
-  font-family: Arial;
+  font-family: 'Times New Roman', Times, serif;
   font-size: 50px;
   color: black; }
   /* line 381, ../../source_sass/_base.scss */
@@ -4565,12 +4565,12 @@ body {
 
 /* line 416, ../../source_sass/_base.scss */
 input:not([type]):focus:not([readonly]), input[type=text]:focus:not([readonly]), input[type=password]:focus:not([readonly]), input[type=email]:focus:not([readonly]), input[type=url]:focus:not([readonly]), input[type=time]:focus:not([readonly]), input[type=date]:focus:not([readonly]), input[type=datetime]:focus:not([readonly]), input[type=datetime-local]:focus:not([readonly]), input[type=tel]:focus:not([readonly]), input[type=number]:focus:not([readonly]), input[type=search]:focus:not([readonly]), textarea.materialize-textarea:focus:not([readonly]) {
-  border-bottom: 1px solid #C0392B !important;
-  box-shadow: 0 1px 0 0 #C0392B !important; }
+  border-bottom: 1px solid #960018 !important;
+  box-shadow: 0 1px 0 0 #960018 !important; }
 
 /* line 421, ../../source_sass/_base.scss */
 input:not([type]):focus:not([readonly]), input[type=text]:focus:not([readonly]) + label, input[type=password]:focus:not([readonly]), input[type=email]:focus:not([readonly]) + label, input[type=url]:focus:not([readonly]), input[type=time]:focus:not([readonly]), input[type=date]:focus:not([readonly]), input[type=datetime]:focus:not([readonly]), input[type=datetime-local]:focus:not([readonly]), input[type=tel]:focus:not([readonly]), input[type=number]:focus:not([readonly]), input[type=search]:focus:not([readonly]), textarea.materialize-textarea:focus:not([readonly]) + label {
-  color: #C0392B !important; }
+  color: #960018 !important; }
 
 /* line 425, ../../source_sass/_base.scss */
 .input-field {
@@ -4578,11 +4578,11 @@ input:not([type]):focus:not([readonly]), input[type=text]:focus:not([readonly]) 
 
 /* line 428, ../../source_sass/_base.scss */
 .input-field .prefix.active {
-  color: #C0392B !important; }
+  color: #960018 !important; }
 
 /* line 432, ../../source_sass/_base.scss */
 #submit-button {
-  background-color: #C0392B;
+  background-color: #960018;
   color: white; }
 
 /* toast */
@@ -4603,7 +4603,7 @@ input:not([type]):focus:not([readonly]), input[type=text]:focus:not([readonly]) 
 
 /* line 463, ../../source_sass/_base.scss */
 body {
-  font-family: 'Arial', sans-serif;
+  font-family: 'Times New Roman', Times, serif;
   font-size: 16px;
   font-weight: 300;
   line-height: 22px;
@@ -4724,7 +4724,7 @@ h3 {
   width: 100%;
   height: 50%;
   padding: 10px;
-  font-family: 'mankSans';
+  font-family: 'Times New Roman', Times, serif;
   font-size: 1.8em;
   line-height: 1.4em;
   color: black;
@@ -4745,7 +4745,7 @@ h3 {
   width: 100%;
   height: 50%;
   padding: 10px;
-  font-family: 'mankSans';
+  font-family: 'Times New Roman', Times, serif;
   font-size: 1em;
   font-weight: 800;
   line-height: 1.4em;
@@ -4770,3 +4770,13 @@ h3 {
   NOTE: Do not touch this file. Write the bulk of your custom styles
   in _base.scss
 */
+
+/* contact links */
+#contact a {
+  color: #960018;
+}
+
+#contact a:hover {
+  color: #6B0011;
+  text-decoration: underline;
+}
